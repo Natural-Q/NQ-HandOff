@@ -75,7 +75,7 @@ skill 触发，AI 盘点你的文档和记忆，对照实际发生的事做对�
 ### 目录结构
 
 ```
-handoff/
+NQ-HandOff/
 ├── SKILL.md          ← skill 的大脑：触发描述 + 完整编辑工作流
 ├── LICENSE
 └── README.md

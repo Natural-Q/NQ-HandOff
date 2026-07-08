@@ -66,7 +66,7 @@ What was dropped: cross-platform support (Codex/OpenCode), a "graduate/promote" 
 
 ## Quick start
 
-This is a **Claude Code / ZCode skill**. Drop the `handoff` folder into your skills directory, then at the end of a session tell your AI:
+This is a **Claude Code / ZCode skill**. Drop the `NQ-HandOff` folder into your skills directory, then at the end of a session tell your AI:
 
 > "sync up" / "tidy up docs" / "handoff" / "收尾" / "整理一下" / "同步一下"
 
@@ -75,7 +75,7 @@ The skill triggers, the AI inventories your docs + memory, and reconciles them a
 ### Skill layout
 
 ```
-handoff/
+NQ-HandOff/
 ├── SKILL.md          ← the skill's brain: trigger description + full editorial workflow
 ├── LICENSE
 └── README.md
